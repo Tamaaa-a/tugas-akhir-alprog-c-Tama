@@ -263,7 +263,7 @@ Program selesai.
 ## Tautan Dokumentasi Repositori
 - Usulan Masalah: [Usulan Masalah](/docs/usulan-masalah.md)
 - Rancangan Program: [Rancangan Program](docs/rancangan.md)
-- Laporan Akhir: [Laporan Akhir](docs/laporan.md)
+- Laporan Akhir: [Laporan Akhir](docs/Laporan.pdf)
 - Pengujian Program: [Pengujian Program](docs/pengujian.md)
 - Catatan Proses: [Catatan Proses](docs/catatan-proses.md)
 - Pernyataan Penggunaan AI: [Penggunaan AI](docs/penggunaan-ai.md)
@@ -271,7 +271,7 @@ Program selesai.
 ---
 
 ## Video Presentasi
-- Tautan Video: [Video Presentasi](https)
+- Tautan Video: [Video Presentasi](https://youtu.be/7jrCBAI6q1g)
 
 ---
 
